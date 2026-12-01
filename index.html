@@ -296,7 +296,26 @@
     </div>
   </div>
 
-  <!-- SCHEDULE -->
+    <!-- WELCOME DINNER -->
+  <div class="page" id="welcomedinner">
+    <div class="inner">
+      <div class="page-ghost" style="font-size:clamp(68px, 9.2vw, 108px); top:28px; left:50%; transform:translateX(-50%); white-space:nowrap;">Welcome Dinner</div>
+      <div style="text-align:center; margin-bottom:20px; position:relative; z-index:1;">
+        <span class="tag">WELCOME DINNER</span>
+        <div class="script" style="font-size:clamp(48px, 6.5vw, 90px); opacity:0.8;">16 June 2027</div>
+      </div>
+      <hr class="dashed">
+      <div style="position:relative; z-index:1; font-size:clamp(11px, 2.0vw, 27px);">
+        <div class="rrow"><span class="muted">TIME:</span><span>Details to follow.</span></div>
+        <div class="rrow"><span class="muted">LOCATION:</span><span>Details to follow.</span></div>
+        <div class="rrow"><span class="muted">DRESS CODE:</span><span>Casual</span></div>
+      </div>
+      <hr class="dashed">
+      <div style="text-align:center; font-size:clamp(8px, 1.1vw, 13px); letter-spacing:0.14em; color:#2F4156; opacity:1;">- - - - - - - - - - - - - - - - - - - - -</div>
+    </div>
+  </div>
+
+  <!-- WEDDING SCHEDULE -->
   <div class="page" id="schedule">
     <div class="inner">
       <div class="page-ghost" style="font-size:clamp(130px, 19vw, 260px); top:10px; left:50%; transform:translateX(-60%);">Schedule</div>
@@ -477,7 +496,7 @@
     document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
     document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
     document.getElementById(id).classList.add('active');
-    const ids = ['home','schedule','travel','thingstodo','gallery','faqs','registry'];
+    const ids = ['home','welcomedinner','weddingschedule','travel','thingstodo','gallery','faqs','registry'];
     const idx = ids.indexOf(id);
     if (idx !== -1) document.querySelectorAll('.nav-link')[idx].classList.add('active');
     window.scrollTo(0, 0);
